@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6k0135/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0135/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 律戒本疏
+  identifiers:
+    krp: KR6k0135
+    cbeta: T85n2789
+    cbeta_old_id: T85n2789
+    authorityid: CA0004809
+    json_key: T2789
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2789.xml
+    old_id: T85n2789
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0135_000-T.yaml, hash: 'sha256:06a25c7bd3816254724e759fc634649ae1da4e4c9954079730a9d3c8794f8f1d'}
+  - {seq: 1, filename: KR6k0135_001-T.yaml, hash: 'sha256:145a752612c57a77566c84efce94f54036efdb49121ef1475eac7118b2e3fb05'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0135_000-T.markers.yaml, hash: 'sha256:8daa5af6285b0595535397b96e94e15b4a8833a781e3a0a41f8539fef2a0087c'}
+  - {seq: 1, role: markers, filename: assets/KR6k0135_001-T.markers.yaml, hash: 'sha256:8de992e995646c88d92dd01149006851fc5829dd6a2e3964b3d63e510d7a66c4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0135_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11437
+  label: 律戒本疏
+  type: juan
+  level: 1
+hash: sha256:f7e3a82b9c92f412d507d5a0801f455d97810f0b234ec449f9ece4480e84f3f5
