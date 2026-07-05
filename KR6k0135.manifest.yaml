@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0135_000.yaml, hash: 'sha256:06a25c7bd3816254724e759fc634649ae1da4e4c9954079730a9d3c8794f8f1d'}
-  - {seq: 1, filename: KR6k0135_001.yaml, hash: 'sha256:9984033cddb81e53d6cd9335866473f26048654b2c821b35d4e3bef13d78af23'}
+  - {seq: 1, filename: KR6k0135_001.yaml, hash: 'sha256:145a752612c57a77566c84efce94f54036efdb49121ef1475eac7118b2e3fb05'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0135_001.markers.yaml, hash: 'sha256:3b5c61b77408a8d8e821d98b465e461441b6729c13fba20ffe51324a11848282'}
+  - {seq: 0, role: markers, filename: assets/KR6k0135_000.markers.yaml, hash: 'sha256:dc4358cc61dd50d745ba0f3acbedd096209185651e0ddaa1ccbeb025e7614a3f'}
+  - {seq: 1, role: markers, filename: assets/KR6k0135_001.markers.yaml, hash: 'sha256:6ee923b81f9cc495b6956d058cffae50bcc84c3ae9bb63d2d7f3a9db58e9e009'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 律戒本疏
   type: juan
   level: 1
-hash: sha256:95b61895413827a17e0d46d8409ca23211570007b1f37ac4ccbe79be65daad1f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:55d783c2e5ef331d7e483f70f6105b68bdf143c68dd3669487c66140fbfd08f8
